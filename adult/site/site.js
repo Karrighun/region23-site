@@ -2,7 +2,7 @@
 (function(){
   document.documentElement.classList.add('js');
   /* данные из админки (телефон, Telegram, эмблемы, правки ленты): при публикации сюда пишет region23-admin */
-  /*cms:cfg*/var CFG={"phone":"+7 (962) 853-53-75","contact":"Мария, администратор","tg":"XKREGION23","kidsTg":"hk_region23_kids","max":"https://max.ru/","about":"Любительская хоккейная команда Анапы с 2019 года. Пятикратный чемпион Ночной хоккейной лиги Краснодарского края, первый обладатель Кубка Южной столицы.","arena":"Ледовый каток «Джунгли»","address":"Анапа, Котломской проезд, 1","away":"Выезды: Краснодар, Ice Palace · ст. Северская, «Клуб загородного отдыха» · Горячий Ключ, ЛД «Барс»","crests":{"Титан":"img/crest-titan2.webp","Гвардия":"img/crest-gvardiya.webp","One Timer":"img/crest-onetimer.webp","Ключ":"img/crest-klyuch.webp","Черномортранснефть":"img/crest-chtn.webp","Шторм":"img/crest-shtorm.webp"},"news":{"hide":[],"pin":[],"add":[]}};/*/cms:cfg*/
+  /*cms:cfg*/var CFG={"phone":"+7 (962) 853-53-75","contact":"Мария, администратор","tg":"XKREGION23","kidsTg":"hk_region23_kids","max":"https://max.ru/join/jd6oipHxvD-2yMUI8escnfrVtMPB3ZOGJjceZRvpf_8","about":"Любительская хоккейная команда Анапы с 2019 года. Пятикратный чемпион Ночной хоккейной лиги Краснодарского края, первый обладатель Кубка Южной столицы.","arena":"Ледовый каток «Джунгли»","address":"Анапа, Котломской проезд, 1","away":"Выезды: Краснодар, Ice Palace · ст. Северская, «Клуб загородного отдыха» · Горячий Ключ, ЛД «Барс»","crests":{"Титан":"img/crest-titan2.webp","Гвардия":"img/crest-gvardiya.webp","One Timer":"img/crest-onetimer.webp","Ключ":"img/crest-klyuch.webp","Черномортранснефть":"img/crest-chtn.webp","Шторм":"img/crest-shtorm.webp"},"news":{"hide":[],"pin":[],"add":[]}};/*/cms:cfg*/
   window.CFG_CRESTS=CFG.crests||{};
   var tel=function(p){var d=String(p||'').replace(/\D/g,'');if(d.length===11&&d[0]==='8')d='7'+d.slice(1);return '+'+d};
   var hesc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
@@ -77,6 +77,34 @@
     btn.addEventListener('click',function(){box.classList.contains('open')?close():open()});
     box.querySelector('.xm-close').addEventListener('click',close);
     addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open'))close()});
+  })();
+
+  // переход в Telegram-канал клуба → окно выбора «Telegram или MAX» (ссылка MAX — CFG.max из панели)
+  (function(){
+    var max=CFG.max||'',tg=String(CFG.tg||'').toLowerCase();
+    if(!/^https:\/\/max\.ru\/.+/.test(max)||!tg)return;
+    var box=null,last=null;
+    var isClub=function(h){var m=/^https?:\/\/t\.me\/(?:s\/)?([^/?#]+)/i.exec(h||'');return m&&m[1].toLowerCase()===tg};
+    function close(){if(!box||box.hidden)return;box.hidden=true;document.documentElement.classList.remove('chs-lock');if(last)last.focus()}
+    function open(href,a){
+      if(!box){box=document.createElement('div');box.className='chs';box.hidden=true;
+        box.innerHTML='<div class="chs-p" role="dialog" aria-modal="true" aria-labelledby="chs-h"><button class="chs-x" type="button" aria-label="Закрыть">×</button>'+
+          '<h3 id="chs-h">Где читать новости?</h3><p>Канал клуба есть в Telegram и в MAX — выберите, где удобнее.</p>'+
+          '<a class="chs-b tg" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.6 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L7 13 2.5 11.6c-1-.3-1-1 .2-1.5L20.5 3.3c.8-.3 1.6.2 1.4 1.3Z"/></svg>Читать в Telegram</a>'+
+          '<a class="chs-b mx" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7.5 15.5v-7l4.5 4.5 4.5-4.5v7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>Читать в MAX</a></div>';
+        document.body.appendChild(box);
+        box.addEventListener('click',function(e){if(e.target===box||e.target.closest('.chs-x')||e.target.closest('.chs-b'))close()});
+        addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+      }
+      last=a;box.querySelector('.tg').href=href;box.querySelector('.mx').href=max;
+      box.hidden=false;document.documentElement.classList.add('chs-lock');box.querySelector('.tg').focus();
+    }
+    document.addEventListener('click',function(e){
+      if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      var a=e.target.closest&&e.target.closest('a[href]');
+      if(!a||a.hasAttribute('data-play')||a.hasAttribute('data-i')||a.closest('.chs')||!isClub(a.href))return;
+      e.preventDefault();var dl=a.closest('dialog[open]');if(dl)dl.close();open(a.href,a);
+    });
   })();
 
   // появление блоков — assets/anim.js (4 варианта)
