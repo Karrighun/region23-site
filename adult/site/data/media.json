@@ -1,7 +1,28 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-11-29T02:55:44+00:00",
+ "updated": "2026-11-29T09:34:32+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2439_0.jpg",
+   "w": 600,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2439",
+   "date": "2026-11-29T08:04:03+00:00",
+   "caption": "УГАДАЙ СЧЁТ — ПОЛУЧИ ПИЦЦУ"
+  },
+  {
+   "type": "video",
+   "src": null,
+   "poster": null,
+   "thumb": "data/img/2438_v0.jpg",
+   "dur": "1:19",
+   "w": 180,
+   "h": 320,
+   "post": "https://t.me/XKREGION23/2438",
+   "date": "2026-11-29T05:04:45+00:00",
+   "caption": "Мы можем быть взрослыми и сильными, но для мамы всегда остаёмся детьми…"
+  },
   {
    "type": "photo",
    "src": "data/img/2437_0.jpg",
