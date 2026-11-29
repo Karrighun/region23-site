@@ -1,7 +1,40 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-11-29T11:45:06+00:00",
+ "updated": "2026-11-29T20:18:14+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2440_0.jpg",
+   "w": 800,
+   "h": 157,
+   "post": "https://t.me/XKREGION23/2440",
+   "date": "2026-11-29T15:22:43+00:00",
+   "caption": "Друзья, ну что, пора подводить итоги наших хоккейных выходных"
+  },
+  {
+   "type": "video",
+   "src": "data/video/2440_0.mp4",
+   "poster": "data/video/2440_0.jpg",
+   "thumb": null,
+   "dur": "0:24",
+   "w": 720,
+   "h": 1280,
+   "post": "https://t.me/XKREGION23/2440",
+   "date": "2026-11-29T15:22:43+00:00",
+   "caption": "Друзья, ну что, пора подводить итоги наших хоккейных выходных"
+  },
+  {
+   "type": "video",
+   "src": "data/video/2440_1.mp4",
+   "poster": "data/video/2440_1.jpg",
+   "thumb": null,
+   "dur": "0:23",
+   "w": 720,
+   "h": 1280,
+   "post": "https://t.me/XKREGION23/2440",
+   "date": "2026-11-29T15:22:43+00:00",
+   "caption": "Друзья, ну что, пора подводить итоги наших хоккейных выходных"
+  },
   {
    "type": "photo",
    "src": "data/img/2439_0.jpg",
