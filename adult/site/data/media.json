@@ -1,7 +1,16 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-12-01T03:00:01+00:00",
+ "updated": "2026-12-01T20:53:30+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2444_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2444",
+   "date": "2026-12-01T15:57:11+00:00",
+   "caption": "Сегодня — Всероссийский день хоккея"
+  },
   {
    "type": "photo",
    "src": "data/img/2443_0.jpg",
