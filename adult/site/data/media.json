@@ -1,7 +1,16 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-11-30T12:09:14+00:00",
+ "updated": "2026-12-01T03:00:01+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2443_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2443",
+   "date": "2026-11-30T16:11:28+00:00",
+   "caption": "Сегодня поздравляем с днём рождения Даниила Ильина"
+  },
   {
    "type": "photo",
    "src": "data/img/2440_0.jpg",
