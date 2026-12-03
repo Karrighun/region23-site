@@ -1,7 +1,34 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-12-02T16:47:30+00:00",
+ "updated": "2026-12-03T18:42:43+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2447_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2447",
+   "date": "2026-12-03T08:00:05+00:00",
+   "caption": "А вот и промежуточный список бомбардиров"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/2445_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2445",
+   "date": "2026-12-03T07:59:52+00:00",
+   "caption": "ДЕЙСТВУЮЩИЙ ЧЕМПИОН НЕ СОБИРАЕТСЯ ТЕРЯТЬ ОЧКИ"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/2445_1.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2445",
+   "date": "2026-12-03T07:59:52+00:00",
+   "caption": "ДЕЙСТВУЮЩИЙ ЧЕМПИОН НЕ СОБИРАЕТСЯ ТЕРЯТЬ ОЧКИ"
+  },
   {
    "type": "photo",
    "src": "data/img/2444_0.jpg",
@@ -1561,123 +1588,6 @@
    "post": "https://t.me/XKREGION23/2278",
    "date": "2026-05-12T12:07:00+00:00",
    "caption": ""
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2277_v0.jpg",
-   "dur": "0:21",
-   "w": 179,
-   "h": 320,
-   "post": "https://t.me/XKREGION23/2277",
-   "date": "2026-05-12T11:58:49+00:00",
-   "caption": "Вышли на разминку"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2276_0.mp4",
-   "poster": "data/video/2276_0.jpg",
-   "thumb": null,
-   "dur": "0:06",
-   "w": 720,
-   "h": 1278,
-   "post": "https://t.me/XKREGION23/2276",
-   "date": "2026-05-12T11:26:20+00:00",
-   "caption": "А мы уже на месте"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2275_0.jpg",
-   "w": 640,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2275",
-   "date": "2026-05-12T08:06:24+00:00",
-   "caption": "Встречаемся в 15:30 в прямом эфире"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2274_0.mp4",
-   "poster": "data/video/2274_0.jpg",
-   "thumb": null,
-   "dur": "0:14",
-   "w": 720,
-   "h": 1280,
-   "post": "https://t.me/XKREGION23/2274",
-   "date": "2026-05-12T06:43:19+00:00",
-   "caption": "Фестиваль фестивалем, а тренды сами себя не снимут"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2273_0.mp4",
-   "poster": "data/video/2273_0.jpg",
-   "thumb": null,
-   "dur": "0:30",
-   "w": 720,
-   "h": 406,
-   "post": "https://t.me/XKREGION23/2273",
-   "date": "2026-05-11T18:51:38+00:00",
-   "caption": "150! Шайба Дмитрия Кушнерёва, которая принесла ему звание «макаровца»"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2272_0.jpg",
-   "w": 640,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2272",
-   "date": "2026-05-11T17:07:52+00:00",
-   "caption": "Завтра — 2-й игровой день #ХоккейФест2026"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2271_0.jpg",
-   "w": 800,
-   "h": 527,
-   "post": "https://t.me/XKREGION23/2271",
-   "date": "2026-05-11T16:29:02+00:00",
-   "caption": "Больше фото с сегодняшнего матча по ссылке ниже"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2269_0.jpg",
-   "w": 510,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2269",
-   "date": "2026-05-11T16:25:36+00:00",
-   "caption": ""
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2269_1.jpg",
-   "w": 415,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2269",
-   "date": "2026-05-11T16:25:36+00:00",
-   "caption": ""
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2268_v0.jpg",
-   "dur": "0:19",
-   "w": 180,
-   "h": 320,
-   "post": "https://t.me/XKREGION23/2268",
-   "date": "2026-05-11T16:13:01+00:00",
-   "caption": "Ну и самое главное событие этого"
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2267_v0.jpg",
-   "dur": "2:52",
-   "w": 178,
-   "h": 320,
-   "post": "https://t.me/XKREGION23/2267",
-   "date": "2026-05-11T16:04:39+00:00",
-   "caption": "То, что было на льду, вы уже видели, а вот что происходило за его пределами — смотрим"
   }
  ]
 }
