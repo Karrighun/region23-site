@@ -1,7 +1,25 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-05T10:27:40+00:00",
+ "updated": "2026-12-05T18:54:18+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/78_0.jpg",
+   "w": 600,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/78",
+   "date": "2026-12-05T12:43:09+00:00",
+   "caption": "3-я игра на сегодня и играют уже старшие ребята 2014-2015 гр"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/77_0.jpg",
+   "w": 600,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/77",
+   "date": "2026-12-05T11:46:34+00:00",
+   "caption": "К игре приступают наши самые маленькие хоккеисты 2020-2022 гр"
+  },
   {
    "type": "video",
    "src": "data/video/72_0.mp4",
