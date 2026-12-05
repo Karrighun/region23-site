@@ -1,7 +1,19 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-05T09:58:15+00:00",
+ "updated": "2026-12-05T10:27:40+00:00",
  "items": [
+  {
+   "type": "video",
+   "src": "data/video/72_0.mp4",
+   "poster": "data/video/72_0.jpg",
+   "thumb": null,
+   "dur": "0:14",
+   "w": 720,
+   "h": 1280,
+   "post": "https://t.me/hk_region23_kids/72",
+   "date": "2026-12-05T10:21:50+00:00",
+   "caption": "Всем привет"
+  },
   {
    "type": "photo",
    "src": "data/img/71_0.jpg",
