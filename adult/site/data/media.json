@@ -1,7 +1,16 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-12-06T08:41:36+00:00",
+ "updated": "2026-12-06T17:45:22+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2450_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2450",
+   "date": "2026-12-06T09:20:22+00:00",
+   "caption": "СМОЖЕТ ЛИ «КЛЮЧ» ОТОБРАТЬ ПЕРВЫЕ ОЧКИ У ДЕЙСТВУЮЩЕГО ЧЕМПИОНА?"
+  },
   {
    "type": "photo",
    "src": "data/img/2448_0.jpg",

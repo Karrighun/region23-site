@@ -1,7 +1,31 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-06T08:41:55+00:00",
+ "updated": "2026-12-06T17:45:36+00:00",
  "items": [
+  {
+   "type": "video",
+   "src": null,
+   "poster": null,
+   "thumb": "data/img/92_v0.jpg",
+   "dur": "0:57",
+   "w": 180,
+   "h": 320,
+   "post": "https://t.me/hk_region23_kids/92",
+   "date": "2026-12-06T12:43:08+00:00",
+   "caption": "Лучшие моменты наших юных хоккеистов 2018-2020гр"
+  },
+  {
+   "type": "video",
+   "src": "data/video/91_0.mp4",
+   "poster": "data/video/91_0.jpg",
+   "thumb": null,
+   "dur": "0:22",
+   "w": 720,
+   "h": 1280,
+   "post": "https://t.me/hk_region23_kids/91",
+   "date": "2026-12-06T11:00:21+00:00",
+   "caption": "Вот за это и любим!…"
+  },
   {
    "type": "photo",
    "src": "data/img/90_0.jpg",
