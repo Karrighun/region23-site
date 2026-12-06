@@ -1,7 +1,67 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-06T00:51:46+00:00",
+ "updated": "2026-12-06T08:41:55+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/90_0.jpg",
+   "w": 600,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/90",
+   "date": "2026-12-06T07:22:41+00:00",
+   "caption": "А мы приступаем к последней игре"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/88_0.jpg",
+   "w": 800,
+   "h": 600,
+   "post": "https://t.me/hk_region23_kids/88",
+   "date": "2026-12-06T07:03:55+00:00",
+   "caption": "Награждение"
+  },
+  {
+   "type": "video",
+   "src": "data/video/88_0.mp4",
+   "poster": "data/video/88_0.jpg",
+   "thumb": null,
+   "dur": "0:17",
+   "w": 720,
+   "h": 1280,
+   "post": "https://t.me/hk_region23_kids/88",
+   "date": "2026-12-06T07:03:55+00:00",
+   "caption": "Награждение"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/86_0.jpg",
+   "w": 600,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/86",
+   "date": "2026-12-06T06:10:54+00:00",
+   "caption": "Вторую свою игру начинают хоккеисты 2020-2022 гр"
+  },
+  {
+   "type": "video",
+   "src": "data/video/85_0.mp4",
+   "poster": "data/video/85_0.jpg",
+   "thumb": null,
+   "dur": "0:07",
+   "w": 720,
+   "h": 1280,
+   "post": "https://t.me/hk_region23_kids/85",
+   "date": "2026-12-06T05:33:02+00:00",
+   "caption": "Самая мощная поддержка наших ребят"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/84_0.jpg",
+   "w": 600,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/84",
+   "date": "2026-12-06T05:09:58+00:00",
+   "caption": "Первый начинают хоккеисты 2018-2020 гр"
+  },
   {
    "type": "photo",
    "src": "data/img/79_0.jpg",
@@ -9,7 +69,7 @@
    "h": 800,
    "post": "https://t.me/hk_region23_kids/79",
    "date": "2026-12-05T19:08:53+00:00",
-   "caption": "Внимание, хоккейная семья"
+   "caption": "⬇ГОЛОСУЕМ ЗА ЛУЧШИХ ИГРОКОВ"
   },
   {
    "type": "photo",
