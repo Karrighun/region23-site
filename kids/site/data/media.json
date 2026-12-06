@@ -1,7 +1,16 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-05T18:54:18+00:00",
+ "updated": "2026-12-06T00:51:46+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/79_0.jpg",
+   "w": 624,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/79",
+   "date": "2026-12-05T19:08:53+00:00",
+   "caption": "Внимание, хоккейная семья"
+  },
   {
    "type": "photo",
    "src": "data/img/78_0.jpg",
