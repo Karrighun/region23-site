@@ -1,7 +1,46 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-07T08:50:18+00:00",
+ "updated": "2026-12-07T22:42:22+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/95_0.jpg",
+   "w": 800,
+   "h": 600,
+   "post": "https://t.me/hk_region23_kids/95",
+   "date": "2026-12-07T19:21:07+00:00",
+   "caption": "Матч завершился нашей победой — 5:4 по буллитам"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/95_1.jpg",
+   "w": 800,
+   "h": 151,
+   "post": "https://t.me/hk_region23_kids/95",
+   "date": "2026-12-07T19:21:07+00:00",
+   "caption": "Матч завершился нашей победой — 5:4 по буллитам"
+  },
+  {
+   "type": "video",
+   "src": null,
+   "poster": null,
+   "thumb": "data/img/95_v0.jpg",
+   "dur": "0:26",
+   "w": 178,
+   "h": 320,
+   "post": "https://t.me/hk_region23_kids/95",
+   "date": "2026-12-07T19:21:07+00:00",
+   "caption": "Матч завершился нашей победой — 5:4 по буллитам"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/94_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/94",
+   "date": "2026-12-07T10:25:49+00:00",
+   "caption": "Болельщики, представляем вам нашего очередного партнёра — «КОФЕ ЛЕТО»"
+  },
   {
    "type": "video",
    "src": null,

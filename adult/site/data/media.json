@@ -1,7 +1,46 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-12-07T08:50:13+00:00",
+ "updated": "2026-12-07T22:42:12+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2464_0.jpg",
+   "w": 800,
+   "h": 600,
+   "post": "https://t.me/XKREGION23/2464",
+   "date": "2026-12-07T19:17:29+00:00",
+   "caption": "Матч завершился нашей победой — 5:4 по буллитам"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/2464_1.jpg",
+   "w": 800,
+   "h": 151,
+   "post": "https://t.me/XKREGION23/2464",
+   "date": "2026-12-07T19:17:29+00:00",
+   "caption": "Матч завершился нашей победой — 5:4 по буллитам"
+  },
+  {
+   "type": "video",
+   "src": null,
+   "poster": null,
+   "thumb": "data/img/2464_v0.jpg",
+   "dur": "0:26",
+   "w": 178,
+   "h": 320,
+   "post": "https://t.me/XKREGION23/2464",
+   "date": "2026-12-07T19:17:29+00:00",
+   "caption": "Матч завершился нашей победой — 5:4 по буллитам"
+  },
+  {
+   "type": "photo",
+   "src": "data/img/2451_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2451",
+   "date": "2026-12-07T09:35:23+00:00",
+   "caption": "Болельщики, представляем вам нашего очередного партнёра — «КОФЕ ЛЕТО»"
+  },
   {
    "type": "photo",
    "src": "data/img/2450_0.jpg",
@@ -1414,207 +1453,6 @@
    "post": "https://t.me/XKREGION23/2298",
    "date": "2026-05-13T16:25:32+00:00",
    "caption": "Сегодня в нашей команде два события:"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2296_0.jpg",
-   "w": 800,
-   "h": 533,
-   "post": "https://t.me/XKREGION23/2296",
-   "date": "2026-05-13T16:15:22+00:00",
-   "caption": "Фото с матча по ссылке ниже"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2296_1.jpg",
-   "w": 800,
-   "h": 533,
-   "post": "https://t.me/XKREGION23/2296",
-   "date": "2026-05-13T16:15:22+00:00",
-   "caption": "Фото с матча по ссылке ниже"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2295_0.jpg",
-   "w": 639,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2295",
-   "date": "2026-05-13T13:58:03+00:00",
-   "caption": "С победой"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2293_0.mp4",
-   "poster": "data/video/2293_0.jpg",
-   "thumb": null,
-   "dur": "0:09",
-   "w": 720,
-   "h": 1280,
-   "post": "https://t.me/XKREGION23/2293",
-   "date": "2026-05-13T12:29:25+00:00",
-   "caption": "Андрей Разин ( главный тренер ХК «Металлург») пожелал ребятам"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2292_0.jpg",
-   "w": 800,
-   "h": 599,
-   "post": "https://t.me/XKREGION23/2292",
-   "date": "2026-05-13T12:25:05+00:00",
-   "caption": "А вот и результат"
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2291_v0.jpg",
-   "dur": "0:49",
-   "w": 178,
-   "h": 320,
-   "post": "https://t.me/XKREGION23/2291",
-   "date": "2026-05-13T12:04:03+00:00",
-   "caption": "Болельщики сегодня основательно готовились к матчу"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2290_0.jpg",
-   "w": 640,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2290",
-   "date": "2026-05-13T11:48:26+00:00",
-   "caption": "Встречаемся в 15:30 в прямом эфире"
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2289_v0.jpg",
-   "dur": "1:39",
-   "w": 320,
-   "h": 146,
-   "post": "https://t.me/XKREGION23/2289",
-   "date": "2026-05-13T07:09:13+00:00",
-   "caption": "Сергей Купцов ни на секунду не выключается из игры и постоянно что-то подсказывает своим п…"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2288_0.jpg",
-   "w": 800,
-   "h": 533,
-   "post": "https://t.me/XKREGION23/2288",
-   "date": "2026-05-13T07:04:27+00:00",
-   "caption": "Наша поддержка"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2287_0.jpg",
-   "w": 640,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2287",
-   "date": "2026-05-12T17:45:00+00:00",
-   "caption": "Завтра — 3-й игровой день #ХоккейФест2026"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2286_0.jpg",
-   "w": 800,
-   "h": 533,
-   "post": "https://t.me/XKREGION23/2286",
-   "date": "2026-05-12T15:33:55+00:00",
-   "caption": "Фото с матча по ссылке ниже"
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2285_v0.jpg",
-   "dur": "5:22",
-   "w": 320,
-   "h": 146,
-   "post": "https://t.me/XKREGION23/2285",
-   "date": "2026-05-12T15:33:38+00:00",
-   "caption": "Обзор сегодняшнего матча"
-  },
-  {
-   "type": "photo",
-   "src": "data/img/2284_0.jpg",
-   "w": 638,
-   "h": 800,
-   "post": "https://t.me/XKREGION23/2284",
-   "date": "2026-05-12T14:06:55+00:00",
-   "caption": "С победой"
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2283_v0.jpg",
-   "dur": "0:18",
-   "w": 179,
-   "h": 320,
-   "post": "https://t.me/XKREGION23/2283",
-   "date": "2026-05-12T14:06:26+00:00",
-   "caption": "Матч окончен"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2282_0.mp4",
-   "poster": "data/video/2282_0.jpg",
-   "thumb": null,
-   "dur": "0:08",
-   "w": 720,
-   "h": 1290,
-   "post": "https://t.me/XKREGION23/2282",
-   "date": "2026-05-12T13:03:04+00:00",
-   "caption": "Первая есть"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2281_0.mp4",
-   "poster": "data/video/2281_0.jpg",
-   "thumb": null,
-   "dur": "0:06",
-   "w": 720,
-   "h": 1290,
-   "post": "https://t.me/XKREGION23/2281",
-   "date": "2026-05-12T12:38:19+00:00",
-   "caption": "Погнали"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2280_0.mp4",
-   "poster": "data/video/2280_0.jpg",
-   "thumb": null,
-   "dur": "0:05",
-   "w": 720,
-   "h": 1290,
-   "post": "https://t.me/XKREGION23/2280",
-   "date": "2026-05-12T12:35:49+00:00",
-   "caption": "Раскатка"
-  },
-  {
-   "type": "video",
-   "src": null,
-   "poster": null,
-   "thumb": "data/img/2279_v0.jpg",
-   "dur": "0:19",
-   "w": 179,
-   "h": 320,
-   "post": "https://t.me/XKREGION23/2279",
-   "date": "2026-05-12T12:29:32+00:00",
-   "caption": "Вышли на арену"
-  },
-  {
-   "type": "video",
-   "src": "data/video/2278_0.mp4",
-   "poster": "data/video/2278_0.jpg",
-   "thumb": null,
-   "dur": "0:09",
-   "w": 720,
-   "h": 1290,
-   "post": "https://t.me/XKREGION23/2278",
-   "date": "2026-05-12T12:07:00+00:00",
-   "caption": ""
   }
  ]
 }
