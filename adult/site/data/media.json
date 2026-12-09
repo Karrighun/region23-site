@@ -1,7 +1,16 @@
 {
  "channel": "XKREGION23",
- "updated": "2026-12-08T20:48:22+00:00",
+ "updated": "2026-12-09T05:27:13+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/2467_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/XKREGION23/2467",
+   "date": "2026-12-09T04:48:27+00:00",
+   "caption": "«РЕГИОН 23», ПОХОЖЕ, НЕ ОСТАНОВИТЬ"
+  },
   {
    "type": "photo",
    "src": "data/img/2464_0.jpg",
