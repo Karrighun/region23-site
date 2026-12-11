@@ -1,7 +1,16 @@
 {
  "channel": "hk_region23_kids",
- "updated": "2026-12-10T08:31:53+00:00",
+ "updated": "2026-12-11T02:29:27+00:00",
  "items": [
+  {
+   "type": "photo",
+   "src": "data/img/99_0.jpg",
+   "w": 640,
+   "h": 800,
+   "post": "https://t.me/hk_region23_kids/99",
+   "date": "2026-12-10T18:22:01+00:00",
+   "caption": "Ну что, друзья, это"
+  },
   {
    "type": "photo",
    "src": "data/img/95_0.jpg",
